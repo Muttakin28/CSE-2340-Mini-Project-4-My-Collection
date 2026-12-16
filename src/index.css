@@ -1,0 +1,232 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #DAF1DE;
+  color: #051F20;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.navbar {
+  background: #051F20;
+  border-bottom: 3px solid #235347;
+  padding: 1rem;
+}
+
+.nav-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand {
+  color: #DAF1DE;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nav-links a {
+  color: #DAF1DE;
+  text-decoration: none;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  background: #163832;
+}
+
+.nav-links a.active {
+  background: #8EB69B;
+  color: #051F20;
+  font-weight: 700;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.page h1 {
+  color: #0B2B26;
+  margin-bottom: 0.75rem;
+}
+
+.center {
+  text-align: center;
+  padding-top: 2rem;
+}
+
+.subtitle {
+  max-width: 520px;
+  margin: 0 auto 1.5rem;
+  color: #163832;
+}
+
+.stat-box {
+  background: #ffffff;
+  border: 2px solid #235347;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 0 auto 1.5rem;
+  max-width: 260px;
+  display: flex;
+  flex-direction: column;
+  color: #235347;
+  font-weight: 600;
+}
+
+.stat-number {
+  font-size: 2.75rem;
+  font-weight: 800;
+  color: #163832;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #8EB69B;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #235347;
+}
+
+.count {
+  font-weight: 600;
+  color: #163832;
+  margin-bottom: 1.25rem;
+}
+
+.empty {
+  background: #8EB69B;
+  color: #051F20;
+  padding: 1.25rem;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background: #ffffff;
+  border: 1.5px solid #8EB69B;
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.card h2 {
+  color: #0B2B26;
+  font-size: 1.2rem;
+}
+
+.badge {
+  align-self: flex-start;
+  background: #8EB69B;
+  color: #051F20;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.quote {
+  color: #163832;
+  font-style: italic;
+}
+
+.full-quote {
+  background: #DAF1DE;
+  border-left: 4px solid #235347;
+  padding: 1rem;
+  border-radius: 6px;
+  font-style: italic;
+}
+
+.btn {
+  display: inline-block;
+  align-self: flex-start;
+  background: #235347;
+  color: #DAF1DE;
+  text-decoration: none;
+  padding: 0.55rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #0B2B26;
+}
+
+.center .btn {
+  align-self: center;
+}
+
+@media (max-width: 420px) {
+  .nav-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ---------- small extras for My Collection ---------- */
+
+/* label above the search box */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+/* the back button is a <button>, so remove the default button look */
+button.btn {
+  border: none;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.back-btn {
+  margin-top: 1.25rem;
+}
+
+/* keep a visible focus ring for keyboard users
+   (the search box rule above removes the default one) */
+a:focus-visible,
+button:focus-visible,
+.search-input:focus-visible {
+  outline: 3px solid #235347;
+  outline-offset: 2px;
+}
+
+.nav-links a:focus-visible {
+  outline-color: #daf1de;
+}
